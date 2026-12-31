@@ -76,7 +76,7 @@ No sign-off, no production. Someone from each business area signs off before the
 
 **Update day**
 
-My window is Saturday, 2:00 to 6:00 a.m.
+My window is Tuesday night into Wednesday, 2:00 to 6:00 a.m.
 
 | Time | What happens |
 | --- | --- |
